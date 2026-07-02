@@ -1,0 +1,20 @@
+# Virtual environment
+myenv/
+venv/
+.venv/
+env/
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment configuration (contains private API keys)
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
